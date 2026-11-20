@@ -61,6 +61,7 @@ I'm always excited to connect with people who share a passion for research, inno
 
 
 # ✨ News
+- [2026.11] &nbsp;💡 We are excited to introduce [**Coda-DaVinci**](https://arxiv.org/abs/2611.26595), the first work in our **Coda (Code-Driven Video Generation Artist)** series! This work explores effective design principles for the Code2Video paradigm and introduces a **task-adaptive agentic framework** to improve video generation through adaptive 3D modeling, physics simulation, and prompt grounding.
 - [2026.11] &nbsp;💡 We release the [**Kling Technical Report**](https://arxiv.org/pdf/2611.04916), sharing practical observations and insights on multimodal understanding for video generation.
 - [2026.09] &nbsp;🎉 One paper is accepted by **NeurIPS 2026**.
 - [2026.08] &nbsp;🎉 One paper is accepted by **EMNLP 2026**.
@@ -84,6 +85,8 @@ I'm always excited to connect with people who share a passion for research, inno
 <span class="publication-anchor" id="models-training"></span>
 **🤖 Models & Training**
 
+- [Coda-DaVinci: Reimagining Video Generation with Code2Video](https://arxiv.org/abs/2611.26595)<br><span style="font-size: 80%;">*Yiyan Ji, Qixun Wang, **Yang Shi\*‡**, Zhuoran Zhang, Yifan Xu, Tengfei Liu, Yuqi Tang, Xiaohan Zhang, Shujie Li, Jiafu Tang, Xuanyu Zhu, Xinyu Liu, Yan He, Yushuo Guan, Zihao Wang, Xianghua Ying†, Shixuan Liu, Haotian Wang†, Wenjing Yang, Zhaoxiang Zhang, Yuanxing Zhang‡, Pengfei Wan, Jiaheng Liu†*</span>
+- [EgoCaptioner: Towards Comprehensive and Fine-Grained Egocentric Video Captioning](https://arxiv.org/abs/2611.26380)<br><span style="font-size: 80%;">*Yuqi Tang, **Yang Shi†**, Yuran Wang, Tengfei Liu, Rundong Wang, Zongyang Qiu, Qixun Wang, Zhuoran Zhang, Xuanyu Zhu, Yifan Xu, Yiyan Ji, Shujie Li, Shixuan Liu, Haotian Wang, Yuanxing Zhang‡, Pengfei Wan, Chengwei Qin†*</span>
 - [Reviso: Not All Visual Evidence Deserves Equal Attention in Video Captioning](https://arxiv.org/abs/2611.03602)<br><span style="font-size: 80%;">*Tengfei Liu, **Yang Shi†‡**, Yuran Wang, Yuqi Tang, Yizhuo Jia, Zhuoran Zhang, Qixun Wang, Shujie Li, Xuanyu Zhu, Xinyu Liu, Minghui Guo, Shixuan Liu†, Haotian Wang†, Yuanxing Zhang‡, Pengfei Wan*</span>
 - [PIGEONS: Incremental Long-Video Captioning with Persistent Identity Gallery and Evolving Overarching Narrative Summary](https://arxiv.org/abs/2610.16066)<br><span style="font-size: 80%;">*Xinlong Chen, Weihong Lin, Yuanxing Zhang, Xinyu Liu, Yue Ding, Bozhou Li, Bohan Zeng, **Yang Shi**, Qiang Liu, Pengfei Wan, Liang Wang, Tieniu Tan*</span>
 - [Answer with Evidence: Consistency-Aware Grounded Visual Question Answering for Roadside Traffic Scenes](https://arxiv.org/abs/2610.05274)<br><span style="font-size: 80%;">*Runwei Guan, Rongsheng Hu, Shangshu Chen, Ningwei Ouyang, Shaofeng Liang, Heyi Lin, Jinjing Zhu, **Yang Shi**, Dongming Wu, Daizong Liu, Henghui Ding, Hui Xiong*</span>
