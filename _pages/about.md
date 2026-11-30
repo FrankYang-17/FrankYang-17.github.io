@@ -61,7 +61,7 @@ I'm always excited to connect with people who share a passion for research, inno
 
 
 # ✨ News
-- [2026.11] &nbsp;💡 We are excited to introduce [**Coda-DaVinci**](https://arxiv.org/abs/2611.26595), the first work in our **Coda (Code-Driven Video Generation Artist)** series! This work explores effective design principles for the Code2Video paradigm and introduces a **task-adaptive agentic framework** to improve video generation through adaptive 3D modeling, physics simulation, and prompt grounding.
+- [2026.11] &nbsp;💡 We are excited to introduce [**Coda-DaVinci**](https://coda-davinci.github.io/), the first work in our [**Coda (Code-Driven Video Generation Artist)**](https://github.com/FrankYang-17/Coda) series! This work explores effective design principles for the Code2Video paradigm and introduces a **task-adaptive agentic framework** to improve video generation through adaptive 3D modeling, physics simulation, and prompt grounding.
 - [2026.11] &nbsp;💡 We release the [**Kling Technical Report**](https://arxiv.org/pdf/2611.04916), sharing practical observations and insights on multimodal understanding for video generation.
 - [2026.09] &nbsp;🎉 One paper is accepted by **NeurIPS 2026**.
 - [2026.08] &nbsp;🎉 One paper is accepted by **EMNLP 2026**.
